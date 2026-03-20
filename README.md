@@ -1,6 +1,6 @@
 # NeuroForge — On-Chain Neural Inference Engine
 
-![NeuroForge UI](./frontend/public/vite.svg)  
+![NeuroForge UI](./frontend/public/favicon.svg)  
 *The First Native On-Chain ML for Polkadot PVM.*
 
 NeuroForge allows smart contracts to think natively. By leveraging PolkaVM and `pallet-revive`, we execute INT8 quantized neural forward passes entirely in Rust at the processor level. This bypasses the EVM interpreter, running **51x cheaper** than equivalent Solidity logic.
