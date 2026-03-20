@@ -1,0 +1,8 @@
+[build]
+target = "C:/Users/Lenovo/AppData/Local/.polkavm-linker/0.31.0/1_91/riscv64emac-unknown-none-polkavm.json"
+
+[unstable]
+build-std = ["core", "alloc"]
+
+[target.'cfg(target_arch = "riscv64")']
+rustflags = ["-Zunstable-options", "-Cpanic=immediate-abort"]
