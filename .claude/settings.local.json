@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(export PATH=\"$HOME/.foundry/bin:$PATH\")",
+      "Bash(export PVM_ENGINE=\"0xeb3626d62D167F9e33C45D4B7E8967C8AdAAd175\")",
+      "Bash(~/.bashrc)",
+      "Bash(mkdir -p ~/neuroforge/solidity/src ~/neuroforge/solidity/script ~/neuroforge/solidity/lib)"
+    ]
+  }
+}
